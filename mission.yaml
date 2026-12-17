@@ -112,7 +112,6 @@ modules:
   STTS: true
   CTLD: false                # settings live in ctld-config.yaml (edit it with ctld-tools)
   CSAR: false
-  AIEN: true
   SKYNET: false              # extended: SKYNET -> { enabled: true, include_red_in_radio: false, dynamic_spawn: false, ... }
   # TUM requires BLUFOR/REDFOR territory trigger zones (each owning an airbase) placed
   # in the Mission Editor, or it aborts at start-up. Uncomment once the zones exist:
